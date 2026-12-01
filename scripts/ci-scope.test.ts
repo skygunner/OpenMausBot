@@ -283,6 +283,7 @@ describe("CI outputs", () => {
       "server/one-home-two-desks.e2e.test.ts",
       "server/one-home.e2e.test.ts",
       "server/parked-cards.e2e.test.ts",
+      "server/places/place-proxy.e2e.test.ts",
       "server/question-cards.e2e.test.ts",
       "server/shared-computers.e2e.test.ts",
       "server/shared-computers.gate.test.ts",
@@ -343,6 +344,7 @@ describe("CI outputs", () => {
       "server/outside-lineage.e2e.test.ts",
       "server/same-name-mentions.e2e.test.ts",
       "server/skill-switch.test.ts",
+      "server/wait-follow-up-lineage.e2e.test.ts",
     ]);
     expect(out.vitest_matrix.include).toEqual([1, 2].map((shard) => ({
       os: "ubuntu-latest", part: `locale tests ${shard}/2`, shard, shards: 2,
